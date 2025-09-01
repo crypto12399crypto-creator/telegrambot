@@ -1,0 +1,17 @@
+# Environment variables
+.env
+
+# Database file
+*.db
+*.db-journal
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
